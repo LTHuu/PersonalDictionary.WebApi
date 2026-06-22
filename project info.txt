@@ -1,0 +1,111 @@
+Quyết định tự xây dựng từ con số 0 là bước đi sáng suốt nhất để nắm chắc gốc rễ backend đó bạn! Tự làm một project nhỏ (kiến trúc Monolith) giúp bạn kiểm soát được từng dòng code, hiểu rõ dữ liệu chạy từ database lên màn hình như thế nào mà không bị ngợp.
+
+Dưới đây là bản thiết kế tài liệu chuẩn chỉ, gọn gàng cho dự án **Từ điển Cá nhân Anh-Việt (Personal Dictionary Web API)** để bạn lưu lại làm kim chỉ nam và triển khai dần dần.
+
+---
+
+# TÀI LIỆU THIẾT KẾ DỰ ÁN: PERSONAL DICTIONARY WEB API
+
+Dự án này là một ứng dụng Web Backend (kiến trúc nguyên khối Monolith) sử dụng **ASP.NET Core** để quản lý kho từ vựng cá nhân, lưu trữ dữ liệu trong **SQL Server (Docker)** và cung cấp các cổng kết nối (API) cho giao diện Frontend.
+
+---
+
+## I. Yêu Cầu Chức Năng (Functional Requirements)
+
+Hệ thống sẽ được chia thành các giai đoạn nhỏ (Sprints) để bạn dễ hoàn thành mà không nản:
+
+### Giai đoạn 1: Quản lý từ vựng cốt lõi (CRUD)
+
+* **Xem danh sách từ:** Cho phép lấy toàn bộ danh sách các từ đã lưu (có hỗ trợ phân trang để sau này app nhiều từ không bị lag).
+* **Tra cứu từ nhanh:** Tìm kiếm từ tiếng Anh dựa trên từ khóa người dùng gõ vào.
+* **Thêm từ mới:** Lưu một từ mới kèm loại từ, nghĩa tiếng Việt, và ví dụ.
+* **Sửa thông tin từ:** Cập nhật lại nghĩa hoặc bổ sung ví dụ cho từ đã có.
+* **Xóa từ:** Gỡ bỏ một từ khỏi kho lưu trữ cá nhân.
+
+### Giai đoạn 2: Nâng cấp tính năng thông minh (Làm sau khi xong GĐ 1)
+
+* **Đánh dấu từ yêu thích / Cần học:** Gắn nhãn hoặc phân loại trạng thái từ (Thuộc / Chưa thuộc / Cần ôn tập).
+* **Lọc từ theo bộ:** Gom nhóm từ vựng theo chủ đề (ví dụ: IT, Giao tiếp, TOEIC).
+
+---
+
+## II. Thiết Kế Cơ Sở Dữ Liệu (Database Schema)
+
+Để lưu vào SQL Server thông qua Entity Framework Core, bạn chỉ cần thiết kế **2 bảng chính** có mối quan hệ **Một - Nhiều ($1 - N$)** với nhau:
+
+### 1. Bảng `Words` (Lưu từ vựng gốc)
+
+| Tên cột (Property) | Kiểu dữ liệu | Đặc điểm | Ghi chú |
+| --- | --- | --- | --- |
+| `Id` | `int` | Khóa chính, tự tăng | Định danh duy nhất cho từ |
+| `Text` | `nvarchar(100)` | Bắt buộc, Không trùng | Từ tiếng Anh (Ví dụ: "Repository") |
+| `Pronunciation` | `nvarchar(100)` | Cho phép NULL | Phiên âm (Ví dụ: "/rɪˈpɒzɪtri/") |
+| `CreatedAt` | `datetime` | Mặc định ngày hiện tại | Thời gian thêm từ để sau này xếp lịch ôn |
+
+### 2. Bảng `Meanings` (Lưu định nghĩa & Ví dụ)
+
+*Một từ tiếng Anh có thể có nhiều ngữ nghĩa hoặc nhiều loại từ khác nhau (Danh từ, Động từ...), vì thế tách riêng bảng này là chuẩn chỉ nhất.*
+
+| Tên cột (Property) | Kiểu dữ liệu | Đặc điểm | Ghi chú |
+| --- | --- | --- | --- |
+| `Id` | `int` | Khóa chính, tự tăng | Định danh nghĩa |
+| `WordId` | `int` | Khóa ngoại | Nối với cột `Id` của bảng `Words` |
+| `PartOfSpeech` | `nvarchar(50)` | Bắt buộc | Loại từ (Noun, Verb, Adjective...) |
+| `VietnameseMeaning` | `nvarchar(500)` | Bắt buộc | Nghĩa tiếng Việt |
+| `ExampleEnglish` | `nvarchar(1000)` | Cho phép NULL | Câu ví dụ bằng tiếng Anh |
+| `ExampleVietnamese` | `nvarchar(1000)` | Cho phép NULL | Dịch nghĩa của câu ví dụ |
+
+---
+
+## III. Cấu Trúc Thư Mục Project (Monolith Architecture)
+
+Khi bạn chọn tạo mới project kiểu **ASP.NET Core Web API**, Visual Studio sẽ tạo ra một cấu trúc cơ bản. Bạn chỉ cần tổ chức các folder bên trong đúng theo form chuẩn dưới đây để code luôn sạch sẽ, dễ tìm:
+
+```text
+PersonalDictionary.WebApi/
+│
+├── 📁 Controllers/                --> [Tầng API] Nơi chứa các file hứng Request từ client
+│   └── 📄 WordsController.cs      --> Định nghĩa các đường dẫn URL (Get, Post, Put, Delete)
+│
+├── 📁 Models/                     --> [Tầng Domain] Chứa các class C# đại diện cho bảng DB
+│   ├── 📄 Word.cs                 
+│   └── 📄 Meaning.cs              
+│
+├── 📁 Data/                       --> [Tầng Infrastructure] Làm việc với Cơ sở dữ liệu
+│   ├── 📄 DictionaryDbContext.cs  --> File cấu hình chính của Entity Framework Core
+│   └── 📁 Migrations/             --> Nơi lưu lịch sử tạo/sửa bảng do EF Core tự sinh ra
+│
+├── 📁 Dtos/                       --> [Data Transfer Object] Gói dữ liệu gửi qua lại giữa Web và Client
+│   ├── 📄 WordCreateDto.cs        --> Cấu trúc dữ liệu bắt buộc phải gửi lên khi muốn thêm từ
+│   └── 📄 WordResponseDto.cs      --> Cấu trúc dữ liệu đẹp đẽ trả về cho giao diện hiển thị
+│
+├── 📄 appsettings.json            --> File cấu hình chuỗi kết nối (ConnectionString) tới Docker
+└── 📄 Program.cs                  --> File chạy chính, nơi khai báo cấu hình dịch vụ hệ thống
+
+```
+
+---
+
+## IV. Danh Sách Các Cổng API Cần Viết (API Endpoints)
+
+Frontend (hoặc phần mềm kiểm tra API như Postman/Swagger) sẽ giao tiếp với Backend của bạn qua các đường link sau:
+
+| Phương thức (Method) | Đường dẫn (URL) | Nhiệm vụ | Dữ liệu gửi đi (Body) |
+| --- | --- | --- | --- |
+| **GET** | `/api/words` | Lấy danh sách từ (có tìm kiếm) | Không |
+| **GET** | `/api/words/{id}` | Xem chi tiết 1 từ và các nghĩa của nó | Điền ID trên URL |
+| **POST** | `/api/words` | Thêm từ mới vào từ điển | JSON chứa từ, nghĩa, ví dụ |
+| **PUT** | `/api/words/{id}` | Sửa thông tin từ | JSON chứa thông tin cập nhật |
+| **DELETE** | `/api/words/{id}` | Xóa một từ | Điền ID trên URL |
+
+---
+
+### 💡 Bước khởi đầu tiếp theo cho bạn:
+
+Tài liệu này đã chốt xong bộ khung. Việc tiếp theo bạn cần làm là:
+
+1. Mở Visual Studio lên, chọn **Create a new project** -> Tìm **ASP.NET Core Web API**.
+2. Đặt tên là `PersonalDictionary.WebApi` và lưu vào ổ `D:\`.
+3. Kiểm tra xem project có tạo ra sẵn một file `WeatherForecastController.cs` mẫu không.
+
+Bạn cứ tạo mới project đi, khi nào tạo xong giao diện sạch sẽ thì báo mình, mình sẽ hướng dẫn bạn viết 2 file Entity đầu tiên là `Word.cs` và `Meaning.cs` dựa theo đúng tài liệu này nhé!
