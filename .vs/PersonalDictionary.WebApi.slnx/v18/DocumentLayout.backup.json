@@ -1,12 +1,232 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\Project\\PersonalDictionary.WebApi\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|d:\\project\\personaldictionary.webapi\\data\\querysql.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|solutionrelative:data\\querysql.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|d:\\project\\personaldictionary.webapi\\models\\dictionarydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|solutionrelative:models\\dictionarydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|d:\\project\\personaldictionary.webapi\\models\\meaning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|solutionrelative:models\\meaning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|d:\\project\\personaldictionary.webapi\\models\\word.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|solutionrelative:models\\word.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|d:\\project\\personaldictionary.webapi\\controllers\\wordscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|solutionrelative:controllers\\wordscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|d:\\project\\personaldictionary.webapi\\controllers\\meaningscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|solutionrelative:controllers\\meaningscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|d:\\project\\personaldictionary.webapi\\dto\\createworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|solutionrelative:dto\\createworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|d:\\project\\personaldictionary.webapi\\dto\\wordresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|solutionrelative:dto\\wordresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|d:\\project\\personaldictionary.webapi\\dto\\updateworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|solutionrelative:dto\\updateworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|d:\\project\\personaldictionary.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|d:\\project\\personaldictionary.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|d:\\project\\personaldictionary.webapi\\dto\\meaningresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|solutionrelative:dto\\meaningresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|d:\\project\\personaldictionary.webapi\\data\\querysql.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{25B56288-5ED3-8F1C-DBE0-4E34519621FA}|PersonalDictionary.WebApi.csproj|solutionrelative:data\\querysql.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Meaning.cs",
+              "DocumentMoniker": "D:\\Project\\PersonalDictionary.WebApi\\Models\\Meaning.cs",
+              "RelativeDocumentMoniker": "Models\\Meaning.cs",
+              "ToolTip": "D:\\Project\\PersonalDictionary.WebApi\\Models\\Meaning.cs",
+              "RelativeToolTip": "Models\\Meaning.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T08:15:01.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Word.cs",
+              "DocumentMoniker": "D:\\Project\\PersonalDictionary.WebApi\\Models\\Word.cs",
+              "RelativeDocumentMoniker": "Models\\Word.cs",
+              "ToolTip": "D:\\Project\\PersonalDictionary.WebApi\\Models\\Word.cs",
+              "RelativeToolTip": "Models\\Word.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T08:13:25.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MeaningResponseDTO.cs",
+              "DocumentMoniker": "D:\\Project\\PersonalDictionary.WebApi\\DTO\\MeaningResponseDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\MeaningResponseDTO.cs",
+              "ToolTip": "D:\\Project\\PersonalDictionary.WebApi\\DTO\\MeaningResponseDTO.cs",
+              "RelativeToolTip": "DTO\\MeaningResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T07:53:10.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MeaningsController.cs",
+              "DocumentMoniker": "D:\\Project\\PersonalDictionary.WebApi\\Controllers\\MeaningsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MeaningsController.cs",
+              "ToolTip": "D:\\Project\\PersonalDictionary.WebApi\\Controllers\\MeaningsController.cs",
+              "RelativeToolTip": "Controllers\\MeaningsController.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAAAH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T07:53:06.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WordsController.cs",
+              "DocumentMoniker": "D:\\Project\\PersonalDictionary.WebApi\\Controllers\\WordsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WordsController.cs",
+              "ToolTip": "D:\\Project\\PersonalDictionary.WebApi\\Controllers\\WordsController.cs",
+              "RelativeToolTip": "Controllers\\WordsController.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAADwv6IAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T04:31:33.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\PersonalDictionary.WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Project\\PersonalDictionary.WebApi\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T04:01:16.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Project\\PersonalDictionary.WebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Project\\PersonalDictionary.WebApi\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-22T04:00:35.548Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "querySql.sql ",
+              "DocumentMoniker": "D:\\Project\\PersonalDictionary.WebApi\\Data\\querySql.sql",
+              "RelativeDocumentMoniker": "Data\\querySql.sql",
+              "ToolTip": "D:\\Project\\PersonalDictionary.WebApi\\Data\\querySql.sql",
+              "RelativeToolTip": "Data\\querySql.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-22T08:21:56.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateWordDTO.cs",
+              "DocumentMoniker": "D:\\Project\\PersonalDictionary.WebApi\\DTO\\CreateWordDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\CreateWordDTO.cs",
+              "ToolTip": "D:\\Project\\PersonalDictionary.WebApi\\DTO\\CreateWordDTO.cs",
+              "RelativeToolTip": "DTO\\CreateWordDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T04:29:22.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UpdateWordDTO.cs",
+              "DocumentMoniker": "D:\\Project\\PersonalDictionary.WebApi\\DTO\\UpdateWordDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\UpdateWordDTO.cs",
+              "ToolTip": "D:\\Project\\PersonalDictionary.WebApi\\DTO\\UpdateWordDTO.cs",
+              "RelativeToolTip": "DTO\\UpdateWordDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T07:18:45.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DictionaryDbContext.cs",
+              "DocumentMoniker": "D:\\Project\\PersonalDictionary.WebApi\\Models\\DictionaryDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\DictionaryDbContext.cs",
+              "ToolTip": "D:\\Project\\PersonalDictionary.WebApi\\Models\\DictionaryDbContext.cs",
+              "RelativeToolTip": "Models\\DictionaryDbContext.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T03:57:45.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WordResponseDTO.cs",
+              "DocumentMoniker": "D:\\Project\\PersonalDictionary.WebApi\\DTO\\WordResponseDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\WordResponseDTO.cs",
+              "ToolTip": "D:\\Project\\PersonalDictionary.WebApi\\DTO\\WordResponseDTO.cs",
+              "RelativeToolTip": "DTO\\WordResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T04:32:44.889Z"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

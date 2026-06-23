@@ -75,8 +75,8 @@ PersonalDictionary.WebApi/
 │   ├── 📄 DictionaryDbContext.cs  --> File cấu hình chính của Entity Framework Core
 │   └── 📁 Migrations/             --> Nơi lưu lịch sử tạo/sửa bảng do EF Core tự sinh ra
 │
-├── 📁 Dtos/                       --> [Data Transfer Object] Gói dữ liệu gửi qua lại giữa Web và Client
-│   ├── 📄 WordCreateDto.cs        --> Cấu trúc dữ liệu bắt buộc phải gửi lên khi muốn thêm từ
+├── 📁 DTO/                       --> [Data Transfer Object] Gói dữ liệu gửi qua lại giữa Web và Client
+│   ├── 📄 CreateWordTO.cs        --> Cấu trúc dữ liệu bắt buộc phải gửi lên khi muốn thêm từ
 │   └── 📄 WordResponseDto.cs      --> Cấu trúc dữ liệu đẹp đẽ trả về cho giao diện hiển thị
 │
 ├── 📄 appsettings.json            --> File cấu hình chuỗi kết nối (ConnectionString) tới Docker

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PersonalDictionary.WebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f3874e50930bd521d2601698ac4fa175890c2280")]
 [assembly: System.Reflection.AssemblyProductAttribute("PersonalDictionary.WebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PersonalDictionary.WebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
